@@ -4,6 +4,15 @@
   pen_name: "Rook Brennan"
   stores:
     kobo: "https://www.kobo.com/ca/en/audiobook/bought-by-the-alpha-3"
+    spotify: "https://open.spotify.com/show/2i2ghJ4XGT8gDFk51S4LO1"
+    elevenreader: "https://elevenreader.io/pt-BR/audiobooks/bought-by-the-alpha-audiobook/pj_Nc7DziZF7wxR613fyu8F"
+
+- title: "Claimed by the Chieftain"
+  pen_name: "Rook Brennan"
+  isbn: "9781997006145"
+  stores:
+    kobo: "https://www.kobo.com/ca/en/audiobook/claimed-by-the-chieftain-2"
+    elevenreader: "https://elevenreader.io/pt-BR/audiobooks/claimed-by-the-chieftain-audiobook/pj_JdGiFoztejp2hiSpUPUr"
 
 # Work ID links each edition to the existing ebook/catalog record.
 # Kobo destinations are Canadian English storefront links; add additional verified
