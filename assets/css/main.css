@@ -1231,3 +1231,75 @@ p:last-child {
 .analytics-consent-actions .btn { color: #202020; border-color: #555; background: #fff; }
 .analytics-settings { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
 .analytics-settings:focus-visible, .analytics-consent button:focus-visible { outline: 3px solid #28306f; outline-offset: 3px; }
+
+/* Midnight Bookshop: production homepage only. Keep shared menus, footer,
+   retailer modal and consent controls intact. */
+.midnight-home {
+  --midnight-bg: #18141c;
+  --midnight-ink: #f8edf0;
+  --midnight-muted: #d1bfc9;
+  --midnight-accent: #f5bfa7;
+  --midnight-line: #54414e;
+  background: var(--midnight-bg);
+  color: var(--midnight-ink);
+}
+.midnight-home .site-header {
+  background: #18141cf5;
+  border-bottom-color: var(--midnight-line);
+}
+.midnight-home .site-header :is(.site-logo,.logo-press,.logo-name,.nav-link,.dropdown-link),
+.midnight-home .site-footer :is(.site-logo,.logo-press,.logo-name) { color: var(--midnight-ink); }
+.midnight-home .site-header :is(.nav-link,.dropdown-link):hover { color: var(--midnight-accent); }
+.midnight-home .site-header .site-logo::before { content: "✦"; color: var(--midnight-accent); margin-right: .45rem; }
+.midnight-home .nav-toggle span { background-color: var(--midnight-ink); }
+.midnight-home .dropdown-menu { background: #241e28; border-color: var(--midnight-line); }
+.midnight-home .site-footer { background: #1d1821; border-color: var(--midnight-line); }
+.midnight-home .footer-legal { background: #150f19; border-color: var(--midnight-line); }
+.midnight-home .site-footer :is(.footer-tagline,.footer-heading,.footer-col a,.footer-legal p,.footer-legal a,.analytics-settings) { color: var(--midnight-muted); }
+.midnight-home :is(.site-header,.site-footer,#main-content) :is(a,button):focus-visible { outline-color: var(--midnight-accent); }
+.midnight-home #main-content a { color: inherit; text-decoration: none; }
+.midnight-home .midnight-hero { padding: 2.8rem 0 2rem; background: radial-gradient(ellipse at 77% -10%, #483345, transparent 64%); }
+.midnight-home .midnight-hero h1,
+.midnight-home .midnight-band h2,
+.midnight-home .midnight-shelf-section h2,
+.midnight-home .midnight-book h3 { font-family: Georgia, var(--font-serif); font-weight: 400; margin: 0; }
+.midnight-home .midnight-hero h1 { font-size: clamp(2.85rem, 7.6vw, 6.2rem); line-height: 1.02; letter-spacing: -.055em; }
+.midnight-home .midnight-hero h1 em { color: var(--midnight-accent); }
+.midnight-home .midnight-eyebrow { color: var(--midnight-accent); font-size: .78rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; margin-bottom: .55rem; }
+.midnight-home .midnight-lead { color: var(--midnight-muted); margin-top: .8rem; max-width: 43ch; }
+.midnight-home .midnight-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.1rem; margin-top: 1.2rem; }
+.midnight-home #main-content .midnight-button,
+.midnight-home #main-content .midnight-quiet { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; font-weight: 700; }
+.midnight-home #main-content .midnight-button { background: var(--midnight-accent); color: #26171c; border: 1px solid var(--midnight-accent); border-radius: 3px; padding: .45rem 1rem; }
+.midnight-home #main-content .midnight-button:hover { background: #ffdbc9; }
+.midnight-home #main-content .midnight-outline { background: transparent; color: var(--midnight-ink); border-color: var(--midnight-line); }
+.midnight-home #main-content .midnight-outline:hover { background: #382937; }
+.midnight-home #main-content .midnight-quiet { text-decoration: underline; text-underline-offset: 4px; }
+.midnight-home .midnight-shelf-section h2 { font-size: 1.8rem; margin-bottom: .8rem; }
+.midnight-home .midnight-shelf, .midnight-home .midnight-authors { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.midnight-home .midnight-frame { position: relative; aspect-ratio: 1.03; border: 1px solid var(--midnight-line); background: radial-gradient(ellipse at 48% 28%, var(--midnight-glow), #211b28 77%); border-radius: 3px; }
+.midnight-home .midnight-frame img { position: absolute; inset: 0; width: 100%; height: 100%; padding: .65rem; object-fit: contain; }
+.midnight-home .midnight-book h3 { font-size: 1.32rem; line-height: 1.18; margin-top: .55rem; }
+.midnight-home .midnight-book p { color: var(--midnight-accent); font-size: .78rem; letter-spacing: .09em; text-transform: uppercase; margin-top: .2rem; }
+.midnight-home .midnight-book a:hover h3, .midnight-home .midnight-author:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+.midnight-home .midnight-band { border-top: 1px solid var(--midnight-line); margin-top: 2rem; padding-top: 1.5rem; }
+.midnight-home .midnight-band h2 { font-size: clamp(2rem,4.3vw,3.35rem); line-height: 1.1; letter-spacing: -.04em; }
+.midnight-home .midnight-authors { margin-top: 1rem; gap: .65rem; }
+.midnight-home .midnight-author { display: grid; align-content: center; min-height: 93px; padding: .75rem; border: 1px solid var(--midnight-line); border-top: 3px solid var(--midnight-pen); background: #24202a; }
+.midnight-home .midnight-author span { font-size: .82rem; color: var(--midnight-muted); line-height: 1.25; }
+.midnight-home .midnight-author strong { font: 1.36rem/1.15 Georgia, var(--font-serif); margin-top: .35rem; }
+.midnight-home .midnight-audio { display: flex; align-items: center; gap: 1.65rem; }
+.midnight-home .midnight-audio-cover { width: 107px; flex: none; }
+.midnight-home .midnight-audio-cover img { width: 100%; height: auto; }
+.midnight-home #main-content [id] { scroll-margin-top: 5rem; }
+@media (max-width: 768px) {
+  .midnight-home .site-header .primary-nav { background: #241e28; border-color: var(--midnight-line); }
+  .midnight-home .midnight-hero { padding: 1.75rem 0 1.55rem; }
+  .midnight-home .midnight-shelf, .midnight-home .midnight-authors { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
+  .midnight-home .midnight-frame img { padding: .45rem; }
+  .midnight-home .midnight-book h3 { font-size: 1.1rem; }
+  .midnight-home .midnight-author strong { font-size: 1.17rem; }
+  .midnight-home .midnight-audio { align-items: flex-start; gap: 1rem; }
+  .midnight-home .midnight-audio-cover { width: 74px; }
+  .midnight-home .midnight-audio .midnight-actions { gap: .35rem .6rem; }
+}
