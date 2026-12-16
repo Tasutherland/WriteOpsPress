@@ -1262,7 +1262,7 @@ p:last-child {
 .midnight-home .midnight-hero h1,
 .midnight-home .midnight-band h2,
 .midnight-home .midnight-shelf-section h2,
-.midnight-home .midnight-book h3 { font-family: Georgia, var(--font-serif); font-weight: 400; margin: 0; }
+.midnight-home .midnight-book h3 { font-family: Georgia, var(--font-serif); font-weight: 400; margin: 0; color: var(--midnight-ink); }
 .midnight-home .midnight-hero h1 { font-size: clamp(2.85rem, 7.6vw, 6.2rem); line-height: 1.02; letter-spacing: -.055em; }
 .midnight-home .midnight-hero h1 em { color: var(--midnight-accent); }
 .midnight-home .midnight-eyebrow { color: var(--midnight-accent); font-size: .78rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; margin-bottom: .55rem; }
