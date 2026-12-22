@@ -59,7 +59,7 @@ permalink: /privacy/
       <h2>5. Your Rights</h2>
       <p>You have the right to:</p>
       <ul>
-        <li><strong>Access or delete</strong> personal information you previously sent us — email <a href="mailto:contact@writeopspress.com">contact@writeopspress.com</a> and we will respond within 30 days.</li>
+        <li><strong>Access or delete</strong> personal information you previously sent us — email <a href="mailto:writeopshq@gmail.com">writeopshq@gmail.com</a> and we will respond within 30 days.</li>
       </ul>
       <p>Depending on your location, you may have rights to access, correct, delete, restrict or object to processing, request data portability, withdraw consent, or complain to your privacy regulator. This includes rights under applicable Canadian, EU/EEA, UK, and other privacy laws. Contact us with requests. We do not require analytics consent to use this site.</p>
 
@@ -74,7 +74,7 @@ permalink: /privacy/
       <p>We may update this policy from time to time. The "last updated" date at the top reflects the most recent revision. Analytics remains optional; continued browsing is not consent to analytics.</p>
 
       <h2>9. Contact</h2>
-      <p>Privacy questions or requests: <a href="mailto:contact@writeopspress.com">contact@writeopspress.com</a></p>
+      <p>Privacy questions or requests: <a href="mailto:writeopshq@gmail.com">writeopshq@gmail.com</a></p>
     </div>
   </div>
 </section>
