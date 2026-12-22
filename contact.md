@@ -15,7 +15,7 @@ permalink: /contact/
         For urgent rights inquiries, please note "Rights" in your subject line.
       </p>
 
-      <form class="contact-form" action="mailto:contact@writeopspress.com" method="get" enctype="text/plain">
+      <form class="contact-form" action="mailto:writeopshq@gmail.com" method="get" enctype="text/plain">
         <div class="form-group">
           <label class="form-label" for="contact-name">Name</label>
           <input class="form-input" type="text" id="contact-name" name="name" placeholder="Your name" required autocomplete="name">
@@ -45,7 +45,7 @@ permalink: /contact/
 
       <h2>Other ways to reach us</h2>
       <ul>
-        <li><strong>General enquiries:</strong> <a href="mailto:contact@writeopspress.com">contact@writeopspress.com</a></li>
+        <li><strong>General enquiries:</strong> <a href="mailto:writeopshq@gmail.com">writeopshq@gmail.com</a></li>
         <li><strong>Rights &amp; licensing:</strong> <a href="mailto:rights@writeopspress.com">rights@writeopspress.com</a></li>
       </ul>
 
