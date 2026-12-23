@@ -8,7 +8,7 @@ ROOT = Pathname.new(__dir__).join('..').expand_path
 DATA_GLOB = ROOT.join('_data', 'books_*.yml').to_s
 REQUIRED_REGIONS = %w[ca us uk au].freeze
 VALID_DISTRIBUTION_GROUPS = %w[amazon-ku wide].freeze
-EXPECTED_ACTIVE_AUTHORS = ['Rook Brennan', 'Ash Wilder', 'M. Farrow', 'Rita Dole'].freeze
+EXPECTED_ACTIVE_AUTHORS = ['Rook Brennan', 'Ash Wilder', 'M. Farrow', 'Rita Dole', 'Erin Keating', 'Andrea Caborn', 'Wade Keeler'].freeze
 EXPECTED_FEATURED_TITLES = {
   'books_rook.yml' => [
     'Full Contact',
