@@ -2,6 +2,7 @@
 layout: pen-name
 title: "Rita Dole"
 pen_id: rita-dole
+author_email: "writeopshq+rita@gmail.com"
 accent: "#4B2A63"
 promise: "High-heat MF monster romance and dark romantasy where bargains cut deep, queens are forged under pressure, and desire has teeth."
 description: "Rita Dole writes high-heat MF monster romance and dark romantasy where bargains cut deep, queens are forged under pressure, and desire has teeth."

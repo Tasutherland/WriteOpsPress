@@ -2,6 +2,7 @@
 layout: pen-name
 title: "Ash Wilder"
 pen_id: ash-wilder
+author_email: "writeopshq+ash@gmail.com"
 accent: "#7A1E2C"
 promise: "Dark, intense MM BDSM and paranormal romance where control, danger, and desire collide."
 description: "Ash Wilder writes dark, intense MM BDSM and paranormal romance where control, danger, and desire collide."

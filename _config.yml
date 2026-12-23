@@ -1,5 +1,5 @@
 title: WriteOps Press
-description: "Independent romance press publishing dark MM romance, monster romance, why-choose romantasy, and dark fantasy romance."
+description: "Independent press publishing romance, romantasy, fantasy and supernatural thrillers."
 url: "https://writeopshq.com"
 baseurl: ""
 email: writeopshq@gmail.com
@@ -70,3 +70,24 @@ pen_names:
     data_key: rita
     promise: "High-heat MF monster romance and dark romantasy where bargains cut deep, queens are forged under pressure, and desire has teeth."
     content_notes: true
+
+  - id: erin-keating
+    name: Erin Keating
+    accent: "#81534A"
+    data_key: erin
+    promise: "Dark contemporary mafia romance and paranormal shifter romantic suspense."
+    content_notes: false
+
+  - id: andrea-caborn
+    name: Andrea Caborn
+    accent: "#655A88"
+    data_key: andrea
+    promise: "LitRPG and progression fantasy."
+    content_notes: false
+
+  - id: wade-keeler
+    name: Wade Keeler
+    accent: "#38576A"
+    data_key: wade
+    promise: "Supernatural thrillers and urban fantasy."
+    content_notes: false

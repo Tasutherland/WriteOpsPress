@@ -2,6 +2,7 @@
 layout: pen-name
 title: "Rook Brennan"
 pen_id: rook-brennan
+author_email: "writeopshq+rook@gmail.com"
 accent: "#2B5D3F"
 promise: "MM monster romance and dark fantasy with dangerous creatures, possessive heat, and love that bites back."
 description: "Rook Brennan writes MM monster romance and dark fantasy with dangerous creatures, possessive heat, and love that bites back."

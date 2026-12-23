@@ -2,6 +2,7 @@
 layout: pen-name
 title: "M. Farrow"
 pen_id: m-farrow
+author_email: "writeopshq+farrow@gmail.com"
 accent: "#28306F"
 promise: "High-heat why-choose monster romantasy where dangerous bargains create impossible bonds, heroines seize power under pressure, and devotion is never limited to two."
 description: "M. Farrow writes high-heat why-choose monster romantasy where dangerous bargains create impossible bonds, heroines seize power under pressure, and devotion is never limited to two."
