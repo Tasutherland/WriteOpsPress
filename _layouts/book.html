@@ -30,12 +30,12 @@
       {% endif %}
     </div>
     <article class="container detail-layout" data-book-title="{{ book.title | escape }}" data-work-id="{{ book.work_id | escape }}" data-author="{{ page.pen_name | escape }}" data-edition="ebook" data-link-placement="book_detail">
-      <div class="detail-cover">
+      {% if book.cover %}<div class="detail-cover">
         {% if book.cover %}
         <img src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title }} by {{ page.pen_name }}" width="320" height="480" fetchpriority="high">
         {% endif %}
-      </div>
-      <div class="detail-copy">
+      </div>{% endif %}
+      <div class="detail-copy"{% unless book.cover %} style="grid-column: 1 / -1;"{% endunless %}>
         <p class="press-eyebrow">{{ page.pen_name }}</p>
         <h1>{{ book.title }}</h1>
         {% if book.series_name %}
@@ -45,7 +45,9 @@
         {% endif %}
         {% if book.hook %}<p class="detail-hook">{{ book.hook }}</p>{% endif %}
         {% if book.blurb %}<div class="detail-blurb">{{ book.blurb | markdownify }}</div>{% endif %}
-        {% if book.availability == "preorder" %}<p class="detail-status">Available for preorder</p>{% endif %}
+        {% if book.availability == "preorder" %}<p class="detail-status">Available for preorder{% if book.release_date %} · <time datetime="{{ book.release_date }}">{{ book.release_date | date: "%B %-d, %Y" }}</time>{% endif %}</p>{% endif %}
+        {% if book.availability == "coming-soon" and book.release_date %}<p class="detail-status">Coming soon · Planned for <time datetime="{{ book.release_date }}">{{ book.release_date | date: "%B %-d, %Y" }}</time></p>{% endif %}
+        {% if book.wide_release_date %}<p class="detail-status">Wide ebook release · <time datetime="{{ book.wide_release_date }}">{{ book.wide_release_date | date: "%B %-d, %Y" }}</time></p>{% endif %}
         <div class="detail-retailers">
           <h2>Where to read</h2>
           {% if book.stores and book.stores.size > 0 %}

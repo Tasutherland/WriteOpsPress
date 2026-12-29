@@ -19,23 +19,29 @@
   cover: "assets/covers/farrow/hexed-by-the-demon-lord.jpg"
   featured: true
   featured_order: 1
-  distribution_group: amazon-ku
+  distribution_group: wide
+  wide_release_date: "2027-01-04"
   stores:
     us: "https://www.amazon.com/dp/B0GZVB658S"
     ca: "https://www.amazon.ca/dp/B0GZVB658S"
     uk: "https://www.amazon.co.uk/dp/B0GZVB658S"
     au: "https://www.amazon.com.au/dp/B0GZVB658S"
+    universal: "https://books2read.com/u/V7j5Kr"
 
 - title: "Kept by the Demon Lord"
+  work_id: "W0191"
   series: "The Noxmere Duet #2"
   hook: "A high-heat monster romantasy where devotion, court pressure, and dangerous bonds deepen under a demon lord's claim."
   cover: "assets/covers/farrow/kept-by-the-demon-lord.jpg"
   featured: false
+  distribution_group: wide
+  wide_release_date: "2027-01-18"
   stores:
     us: "https://www.amazon.com/dp/B0GX35YGT3"
     ca: "https://www.amazon.ca/dp/B0GX35YGT3"
     uk: "https://www.amazon.co.uk/dp/B0GX35YGT3"
     au: "https://www.amazon.com.au/dp/B0GX35YGT3"
+    universal: "https://books2read.com/u/RB9gKn"
 
 - title: "Wanted by the Hungry Hollow"
   work_id: "W0233"
@@ -46,3 +52,15 @@
   featured_order: 3
   distribution_group: amazon-ku
   asin: "B0HJYB1M2H"
+
+- title: "Crowned by Monsters"
+  work_id: "W0256"
+  series: "The Fertile Court Duet #2"
+  hook: "Nessa and the monsters she chose face a court that demands an heir. When fertility magic awakens, the choice must still be hers."
+  cover: "assets/covers/farrow/crowned-by-monsters.jpg"
+  featured: false
+  distribution_group: "wide"
+  availability: "preorder"
+  release_date: "2027-01-15"
+  stores:
+    universal: "https://books2read.com/u/zpDM6D"

@@ -5,12 +5,14 @@
   cover: "assets/covers/rita/the-key-and-the-claim.jpg"
   featured: true
   featured_order: 3
-  distribution_group: amazon-ku
+  distribution_group: wide
+  wide_release_date: "2027-02-04"
   stores:
     us: "https://www.amazon.com/dp/B0GX46GM4T"
     ca: "https://www.amazon.ca/dp/B0GX46GM4T"
     uk: "https://www.amazon.co.uk/dp/B0GX46GM4T"
     au: "https://www.amazon.com.au/dp/B0GX46GM4T"
+    universal: "https://books2read.com/u/XgBP97"
 
 - title: "Monster's Marriage Clause"
   work_id: "W0172"
@@ -27,15 +29,19 @@
     au: "https://www.amazon.com.au/dp/B0H31C16D3"
 
 - title: "Throne of Silver and Salt"
+  work_id: "W0183"
   series: "Warden's Key #2"
   hook: "A dark romantasy monster romance of bargains, saltwater power, dangerous courts, and a throne that demands a price."
   cover: "assets/covers/rita/throne-of-silver-and-salt.jpg"
   featured: false
+  distribution_group: wide
+  wide_release_date: "2027-02-11"
   stores:
     us: "https://www.amazon.com/dp/B0GX2XWK3N"
     ca: "https://www.amazon.ca/dp/B0GX2XWK3N"
     uk: "https://www.amazon.co.uk/dp/B0GX2XWK3N"
     au: "https://www.amazon.com.au/dp/B0GX2XWK3N"
+    universal: "https://books2read.com/u/yPojGB"
 
 - title: "The Demon’s Prize Wager"
   work_id: "W0207"

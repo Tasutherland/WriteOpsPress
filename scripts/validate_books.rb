@@ -159,7 +159,7 @@ book_files.each do |file_path|
 
     cover = book['cover']
     if blank_string?(cover)
-      errors << "#{prefix}: missing or empty cover"
+      errors << "#{prefix}: missing or empty cover" unless book["availability"] == "coming-soon"
     else
       cover_path = ROOT.join(cover)
       errors << "#{prefix}: cover file not found at '#{cover}'" unless cover_path.file?

@@ -18,7 +18,7 @@ authors.each do |author|
   data = YAML.safe_load_file("_data/books_#{author.fetch('data_key')}.yml", permitted_classes: [Date, Time], aliases: true)
   data.each do |book|
     cover = book["cover"].to_s.sub(%r{\A/}, "")
-    if cover.empty? || !File.file?(File.join(site_dir, cover))
+    if (cover.empty? && book["availability"] != "coming-soon") || (!cover.empty? && !File.file?(File.join(site_dir, cover)))
       errors << "#{book['title']}: missing book cover asset #{cover.inspect}"
     end
 

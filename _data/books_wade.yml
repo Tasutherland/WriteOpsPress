@@ -1,1 +1,10 @@
-[]
+- title: "The Dry Drowning"
+  work_id: "W0431"
+  series: "Drew Nash Supernatural Thrillers #1"
+  hook: "A man has drowned. The water can’t explain it."
+  cover: "assets/covers/wade/the-dry-drowning.jpg"
+  featured: true
+  featured_order: 1
+  distribution_group: "amazon-ku"
+  availability: "coming-soon"
+  release_date: "2027-02-22"
