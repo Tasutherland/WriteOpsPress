@@ -19,3 +19,21 @@
   </div>
   {% endif %}
 </section>
+
+{% assign upcoming_books = include.books | where_exp: "book", "book.featured != true" %}
+{% assign upcoming_count = 0 %}
+{% for book in upcoming_books %}
+  {% if book.availability == "preorder" or book.wide_release_date %}{% assign upcoming_count = upcoming_count | plus: 1 %}{% endif %}
+{% endfor %}
+{% if upcoming_count > 0 %}
+<section class="section" aria-labelledby="new-editions-heading">
+  <h2 class="section-heading" id="new-editions-heading">New &amp; Upcoming Editions</h2>
+  <div class="books-grid books-grid--curated">
+    {% for book in upcoming_books %}
+      {% if book.availability == "preorder" or book.wide_release_date %}
+        {% include book-tile.html book=book pen_id=include.pen_id %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

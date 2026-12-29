@@ -31,7 +31,8 @@
       {% if book.detail_url %}<a href="{{ book.detail_url | relative_url }}">{{ book.title }}</a>{% else %}{{ book.title }}{% endif %}
     </h3>
     {% if book.hook %}<p class="book-hook">{{ book.hook }}</p>{% endif %}
-    {% if book.availability == "preorder" %}<p class="book-availability">Preorder</p>{% endif %}
+    {% if book.availability == "preorder" %}<p class="book-availability">Preorder{% if book.release_date %} · <time datetime="{{ book.release_date }}">{{ book.release_date | date: "%B %-d, %Y" }}</time>{% endif %}</p>{% endif %}
+    {% if book.wide_release_date %}<p class="book-availability">Wide ebook release · <time datetime="{{ book.wide_release_date }}">{{ book.wide_release_date | date: "%B %-d, %Y" }}</time></p>{% endif %}
     {% if store_count > 0 %}
     <button class="btn btn-primary buy-btn" data-title="{{ book.title | escape }}" data-stores='{{ book.stores | jsonify | escape }}' aria-haspopup="dialog">
       {% if book.availability == "preorder" %}Choose Preorder Store{% else %}Choose Store{% endif %}
@@ -39,7 +40,7 @@
     {% elsif book.retailer_url %}
     <a class="btn btn-primary retailer-link" href="{{ book.retailer_url }}" target="_blank" rel="noopener noreferrer">{{ book.retailer_label | default: "View Retailers" }}</a>
     {% elsif book.availability == "coming-soon" %}
-    <p class="book-availability">Coming Soon</p>
+    <p class="book-availability">Coming soon{% if book.release_date %} · Planned for <time datetime="{{ book.release_date }}">{{ book.release_date | date: "%B %-d, %Y" }}</time>{% endif %}</p>
     {% else %}
     <p class="book-availability">Retailer links pending</p>
     {% endif %}
